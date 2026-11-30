@@ -68,12 +68,12 @@ ApplicationC#-00/
 
 **1. Clonar o repositório:**
 ```bash
-git clone https://github.com/SEU-USUARIO/----.git
+git clone https://github.com/SEU-USUARIO/ApplicationC--00.git
 ```
 
 **2. Entrar na pasta:**
 ```bash
-cd ----
+cd ApplicationC--00
 ```
 
 **3. Restaurar dependências:**
